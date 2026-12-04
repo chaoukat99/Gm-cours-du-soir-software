@@ -390,7 +390,7 @@ ES6
 
 
 
-let  myArray = ["ali",2000,12.5,false,null,undefined, 10<12,"karim","samir"] ;
+// let  myArray = ["ali",2000,12.5,false,null,undefined, 10<12,"karim","samir"] ;
 
 
 
@@ -409,10 +409,28 @@ let emails = [
 ];
 
 
-console.log(emails)
-console.log("--".repeat(30))
-console.log(emails.filter(el => el != "lina@example.com"     &&  el != "youssef@example.com" ))
-emails[1]="karima@gmail.com";
+
+let newArr=[];
+
+for(let i of emails){
+   if(i=="lina@example.com" || i=="youssef@example.com" ){
+      continue ;
+   }
+   // update 
+   newArr[newArr.length]=i
+}
+
+console.log(newArr)
+
+
+
+
+
+
+// console.log(emails)
+// console.log("--".repeat(30))
+// console.log(emails.filter(el => el != "lina@example.com"     &&  el != "youssef@example.com" ))
+// emails[1]="karima@gmail.com";
 // console.log(emails)
 // console.log(emails.map(el=>"\n We sent the email to the "+el+" address").join(" \n "))
 
@@ -453,4 +471,11 @@ emails[1]="karima@gmail.com";
 
 
 
+
+
+
+let arr =["samir","halim","karim"];
+arr[arr.length]="ali"
+
+arr[arr.length]="aissam"
 
