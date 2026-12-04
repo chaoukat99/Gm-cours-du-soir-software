@@ -264,7 +264,7 @@ ES6
 
 
 
-let age = 15 ;
+// let age = 15 ;
 
 // let result = "";
 // if(age>18){
@@ -291,12 +291,90 @@ let age = 15 ;
 
 // loops 
 
-let i=1;
+// let i=1;
 
 // for
-for(let i =0 ; i<5 ;i++){
-    console.log("Hello "+i)
-}
+// for(let i =0 ; i<1e3 ;i++){
+
+    
+// //    if(i>=266){
+// //     break ;
+// //    }
+
+  
+// if(i==500){
+//     continue ;
+// }
+//     console.log("hello "+ (i));
+    
+// }
+
+
+// alert(display message)  confirm (return boolean ) , prompt(return a typed value) 
+
+
+
+
+
+// let checkAge=prompt("What is your Age ? ");
+
+// if(checkAge>18){
+//     alert("Adult");
+// }else{
+    
+//     alert("Mineur ");
+// }
+// let isUserConnetced = confirm("Are you connected ?")
+
+
+// alert(isUserConnetced)
+
+
+
+// if the condition is true the while should iterate
+
+// while(logical-expression){
+   // code 
+// }
+
+
+// let condition=confirm("You want to go forward ?") ; 
+
+
+
+// while(condition){
+// console.log("Hello "+Math.floor(Math.random()*999999999999999))
+
+
+
+
+// condition=confirm("You want to go forward ?")
+
+// }
+
+
+// do{
+
+//    code a executer 
+
+// }while(condition)
+
+
+// do{
+
+// console.log("Hello "+Math.floor(Math.random()*999999999999999))
+
+
+
+
+// condition=confirm("You want to go forward ?")
+// }while(condition)
+
+
+
+// 1+2+3+4+5+...+10
+// let result=0;
+
 
 // i=0 ; 0<5 ; i=0+1=1
 
@@ -304,3 +382,75 @@ for(let i =0 ; i<5 ;i++){
 // while
 
 // do while 
+
+
+
+// arrays 
+
+
+
+
+let  myArray = ["ali",2000,12.5,false,null,undefined, 10<12,"karim","samir"] ;
+
+
+
+
+let emails = [
+    "ali@example.com",
+    "karim@example.com",
+    "samir@example.com",
+    "sara@example.com",
+    "omar@example.com",
+    "lina@example.com",
+    "youssef@example.com",
+    "nour@example.com",
+    "adam@example.com",
+    "salma@example.com"
+];
+
+
+console.log(emails)
+console.log("--".repeat(30))
+console.log(emails.filter(el => el != "lina@example.com"     &&  el != "youssef@example.com" ))
+emails[1]="karima@gmail.com";
+// console.log(emails)
+// console.log(emails.map(el=>"\n We sent the email to the "+el+" address").join(" \n "))
+
+
+
+// for(let i=0;i<emails.length;i++){
+//    console.log("We sent the email to the "+emails[i]+" address")
+// }
+
+
+
+// index position 
+
+// console.log("")
+
+// console.log(myArray.length);
+
+
+// un programme qui écrit sur le console le message suivant :    
+//  We sent the email to the omar@gmail.com address
+// en se basant sur le nb d'email
+// Read      
+
+
+
+// console.log(myArray[myArray.length-1])       
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
