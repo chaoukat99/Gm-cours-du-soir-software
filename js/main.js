@@ -42,6 +42,8 @@ ES6
 
 
 
+
+
 // let accountName = "SAmir bekkali sjdhsj sjdhshjd sjdhsjdh se" ; // string text 'hello' "hello "  
 // console.log(accountName[accountName.length-1])
 // let age = 19.5 // Number 
@@ -388,6 +390,69 @@ ES6
 // arrays 
 
 
+// let lastNames = [
+//     "Smith",
+//     "Johnson",
+//     "Williams",
+//     "Smith",
+//     "Brown",
+//     "Johnson",
+//     "Jones",
+//     "Miller",
+//     "Brown",
+//     "Davis"
+// ];  
+
+
+
+
+// user Entry 
+
+// const UserEntry = prompt("Veuillez renseigner votre Nom ","Ali") ; 
+
+// let counter = 0;
+// for(  let i=0;i<lastNames.length;i++){
+
+
+//    if(UserEntry == lastNames[i] ){
+//       counter++ ;
+//    }
+
+// }
+
+
+
+// if(counter>0){
+
+//    alert(` L'utilisateur ${UserEntry} se Répete ${counter} fois `) ;
+   
+// }else{
+//    alert(` L'utilisateur ${UserEntry} est Introuvable  `) ;
+  
+// }
+
+
+
+
+
+
+
+
+
+
+//  il faut créer un programme qui demande a l'utilsateur 
+// de saisir un nom en utilisant un prompt js 
+// le programme doit verifier si le nom existe dans le tableau des noms 
+// et doit afficher une alerte si le nom existe en respectant le message suivant ;
+// L'utilsateur Davis est Répetés 2 fois 
+// si l'utilisanetur n'appartient pas au tableau il faut afficher le message alert :
+// l'utilisateur avec le nom Davis est Introuvable 
+
+
+
+
+
+
 
 
 // let  myArray = ["ali",2000,12.5,false,null,undefined, 10<12,"karim","samir"] ;
@@ -395,32 +460,32 @@ ES6
 
 
 
-let emails = [
-    "ali@example.com",
-    "karim@example.com",
-    "samir@example.com",
-    "sara@example.com",
-    "omar@example.com",
-    "lina@example.com",
-    "youssef@example.com",
-    "nour@example.com",
-    "adam@example.com",
-    "salma@example.com"
-];
+// let emails = [
+//     "ali@example.com",
+//     "karim@example.com",
+//     "samir@example.com",
+//     "sara@example.com",
+//     "omar@example.com",
+//     "lina@example.com",
+//     "youssef@example.com",
+//     "nour@example.com",
+//     "adam@example.com",
+//     "salma@example.com"
+// ];
 
 
 
-let newArr=[];
+// let newArr=[];
 
-for(let i of emails){
-   if(i=="lina@example.com" || i=="youssef@example.com" ){
-      continue ;
-   }
-   // update 
-   newArr[newArr.length]=i
-}
+// for(let i of emails){
+//    if(i=="lina@example.com" || i=="youssef@example.com" ){
+//       continue ;
+//    }
+//    // update 
+//    newArr[newArr.length]=i
+// }
 
-console.log(newArr)
+// console.log(newArr)
 
 
 
@@ -474,8 +539,207 @@ console.log(newArr)
 
 
 
-let arr =["samir","halim","karim"];
-arr[arr.length]="ali"
+// let arr =["samir","halim","karim"];
+// arr[arr.length]="ali"
 
-arr[arr.length]="aissam"
+// arr[arr.length]="aissam"
+
+
+
+
+// let users =[ 
+   
+//    "user1" ,
+//    "user2" ,
+//    "user3" ,
+   
+//   ]
+
+
+  // edit an item 
+
+//   users[1]="user22" ;
+ 
+// users[users.length]="user4";
+    
+// console.log(users);
+
+
+
+//  le tableau        
+
+
+
+
+// object 
+
+
+
+
+//
+
+
+
+let  Person = {
+
+   fullname:"Ali chi Haja",
+   age:19,
+   status:"S",
+  
+}
+
+
+
+// CRUD CREATE READ UPDATE DELETE 
+
+
+console.log(Person.age)
+// READ 
+
+Person.fullname="Aissam" ;
+
+
+
+console.log(Person)
+// console.log(Person.age);
+
+
+
+Person.skills=["HTML","css"]
+
+
+console.log(Person)
+
+
+
+
+// delete 
+
+
+
+delete Person.status
+
+
+// console.log(new Date().toLocaleTimeString()) ;     
+// console.log(Person)
+
+
+
+
+const products = [
+
+    { id: 1, name: "Laptop", price: 899.99, category: "Electronics" },
+    { id: 2, name: "Smartphone", price: 699.99, category: "Electronics" },
+    { id: 3, name: "Headphones", price: 149.99, category: "Accessories" },
+    { id: 4, name: "Keyboard", price: 79.99, category: "Accessories" },
+    { id: 5, name: "Mouse", price: 49.99, category: "Accessories" },
+    { id: 6, name: "Monitor", price: 299.99, category: "Electronics" },
+    { id: 7, name: "Office Chair", price: 249.99, category: "Furniture" },
+    { id: 8, name: "Desk Lamp", price: 39.99, category: "Furniture" },
+    { id: 9, name: "Backpack", price: 59.99, category: "Accessories" },
+    { id: 10, name: "Smart Watch", price: 199.99, category: "Electronics" }
+];
+
+console.log(products);
+
+
+
+
+// ecrit un programme qui demande a l'utilisateur de lire     d'entrer le min et le max 
+// aprées le proghramme       
+// il liste une alerte qui affiche tous les produits qui    sont entre le min et le max
+
+
+
+// créer un prograame qui affiche le  meesage suibant : 
+// "Product LIst : Laptop , Smartphone , Headphones,"
+
+
+
+
+
+//. objet.  attribut caractéristique  
+  
+
+
+
+// let str = "samir" ; 
+
+// lowercase uppercase
+// console.log(str.toLowerCase());
+// console.log(str.toUpperCase());
+
+let user= "ali inssan lay 3amerha dar" ;
+
+
+console.log(user.includes("aya"))
+console.log(user.split(""))
+
+
+
+
+console.log("-".repeat(100) );
+
+// "hejlo world"
+// user.replace("l","j");
+
+// console.log(user.length)
+
+// console.log(user);
+// console.log(user.trimStart())
+// console.log(user.trimEnd())
+
+// console.log(user.trim())
+
+
+
+// split
+
+// console.log(user.split(" "))
+
+
+// un programme Js qui affiche l'expression com sur le console en utilisant split
+
+
+
+
+
+
+// user=user.replace("l","j");
+
+// user=user.replace("l","j");
+// console.log(user)
+// console.log(user.replace("l","j"));
+// console.log(user.replaceAll("l","j"));
+
+// let fisrtLetter=user[0]
+// let capitalizeName=user.replace(fisrtLetter,fisrtLetter.toUpperCase());
+// console.log(capitalizeName);
+
+
+// document.querySelector(".cls").innerHTML=user
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
